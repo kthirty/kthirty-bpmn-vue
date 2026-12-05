@@ -1,0 +1,1 @@
+import{d as n,l as s,q as o,s as r,v as c,r as a}from"./index-0EfBvfRf.js";const i=n({name:"SelectTable",__name:"SelectTable",setup(u){const l=a("5"),t=a([]);for(let e=0;e<10;e++)t.value.push({value:e+"",label:"label"+e});return(e,p)=>(s(),o("div",null,[r("div",null,"当前值为："+c(l.value),1)]))}});export{i as default};
